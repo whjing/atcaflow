@@ -1,0 +1,30 @@
+{
+  "obsid": "c3246",
+  "obsdate": "180402",
+  "freq": "2100",
+  "dir_uv": "../data_uv",
+  "dir_info": "../info",
+  "combined_uv": null,
+  "uv_dir": "../data_uv/uvdata",
+  "info_dir": "../info/info",
+  "image_dir": "../image_miriad/image",
+  "bpcal": "1934-638",
+  "gpcal": "1600-48",
+  "target": "g327",
+  "select_src": null,
+  "_notes": {
+    "obsid": "观测项目编号；默认组合 UV 文件名为 obsid.uv",
+    "obsdate": "校准日期，格式 YYMMDD",
+    "freq": "频率标签，与 uvsplit 输出后缀一致",
+    "dir_uv": "组合 UV 数据所在目录",
+    "dir_info": "拆分阶段信息目录",
+    "combined_uv": "组合 UV 数据路径；null 使用 dir_uv/obsid.uv",
+    "uv_dir": "拆分与校准目录前缀，日期后缀由程序添加",
+    "info_dir": "校准信息目录前缀，日期后缀由程序添加",
+    "image_dir": "历史成像目录前缀；当前命令未使用",
+    "bpcal": "带通校准源名称",
+    "gpcal": "增益校准源名称",
+    "target": "目标源名称；当前校准命令未使用",
+    "select_src": "null 表示全部源；也可填写源名数组或逗号分隔字符串"
+  }
+}

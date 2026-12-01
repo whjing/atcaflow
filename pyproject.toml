@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atcaflow"
+version = "0.1.0"
+description = "Reproducible command-line workflows for ATCA MIRIAD data reduction."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Jing"}]
+dependencies = [
+    "astropy",
+    "matplotlib",
+    "natsort",
+    "numpy",
+    "radio-beam",
+    "reproject",
+]
+
+[project.scripts]
+atcaflow = "atcaflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+atcaflow = ["templates/*.json"]
